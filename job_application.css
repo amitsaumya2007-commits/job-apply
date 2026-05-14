@@ -44,7 +44,7 @@ hr{
     flex-direction: column;
     align-items: left;
     margin-bottom:3px;
-    padding-right: 800px;
+    width: 70%;
 }
 
 #bottom-line{
@@ -52,7 +52,7 @@ hr{
 }
 
 footer{
-    padding-right: 800px;
+    width: 80%;
 }
 #age-label{
     margin-top:10px;
@@ -61,4 +61,11 @@ footer{
 a:link{
     color: rgb(29, 116, 222);
     
+}
+header{ 
+    width: 80%;
+    margin-left: auto;
+    margin-right: auto;
+    display: flex;
+    justify-content: flex-start;
 }
