@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <link rel="stylesheet" href="./job_application.css" />
@@ -7,19 +7,18 @@
     <meta name="description" content="Job application form" />
     <title>Job Application Form</title>
   </head>
-  
-    <body>
-      <header>
-        <h1>Job Application form</h1>
-      </header>
-      <div class="body">
+
+  <body>
+    <header>
+      <h1>Job Application form</h1>
+    </header>
+    <div class="body">
       <hr />
       <main>
         <h2>Apply Here</h2>
         <h3>Personal info</h3>
         <form action="/submit" method="POST">
-          <fieldset>
-            <legend>First and Last Name</legend>
+          <label for="name">Name: </label>
             <input
               type="text"
               name="name"
@@ -27,23 +26,21 @@
               required
               minlength="2"
             />
-          </fieldset>
-          <fieldset>
-            <legend>Email Address</legend>
+<br/>
+          <label for="email">Email: </label>
             <input
               type="email"
               name="email"
               placeholder="Email Address"
               required
             />
-          </fieldset>
-          <fieldset>
-            <legend>Phone Number</legend>
+          <br/>
+         
+            <label for="phone">Phone: </label>
             <input type="tel" name="phone" placeholder="Phone" required />
-          </fieldset>
-
-          <fieldset>
-            <legend>Gender and age</legend>
+          <br/>
+ <fieldset>
+          <legend>Gender and Age</legend>
             <input type="radio" name="gender" value="male" id="male" />
             <label for="male">Male</label>
             <input type="radio" name="gender" value="female" id="female" />
@@ -60,8 +57,9 @@
                   required
                 />
               </label>
+              </fieldset>
             </div>
-          </fieldset>
+         
           <div id="container">
             <select name="education" required style="display: inline">
               <option value="">Select your education level</option>
@@ -80,11 +78,13 @@
               <option value="other">Other</option>
             </select>
           </div>
+          <div id="attachment">
           <h3>Attach your Resume</h3>
           <p>File accepted: .pdf, .doc/docx - Max file size: 150KB</p>
-          <fieldset>
+         
             <input type="file" />
-          </fieldset>
+          </div>
+          
           <div id="button">
             <button type="submit">Submit</button>
           </div>
@@ -113,6 +113,6 @@
           </ul>
         </address>
       </footer>
-    </body>
-  </div>
+    </div>
+  </body>
 </html>
