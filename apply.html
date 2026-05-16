@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <link rel="stylesheet" href="./job_application.css" />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Job application form" />
+    <title>Job Application Form</title>
+  </head>
+
+  <body>
+    <header>
+      <h1 style="display: flex;
+    flex-direction: column;
+    align-items: left;
+    margin-bottom:3px;
+    width: 70%;">Job Application form</h1>
+    </header>
+    <div class="body">
+      <hr />
+      <main>
+        <h2>Apply Here</h2>
+        <h3>Personal info</h3>
+        <form action="/submit" method="POST">
+          <label for="name">Name: </label>
+            <input
+              type="text"
+              name="name"
+              placeholder="First and Last Name"
+              required
+              minlength="2"
+            />
+<br/>
+          <label for="email">Email: </label>
+            <input
+              type="email"
+              name="email"
+              placeholder="Email Address"
+              required
+            />
+          <br/>
+         
+            <label for="phone">Phone: </label>
+            <input type="tel" name="phone" placeholder="Phone" required />
+          <br/>
+ <fieldset>
+          <legend>Gender and Age</legend>
+            <input type="radio" name="gender" value="male" id="male" />
+            <label for="male">Male</label>
+            <input type="radio" name="gender" value="female" id="female" />
+            <label for="female">Female</label>
+            <div id="age-label">
+              <label>
+                Age
+                <input
+                  type="number"
+                  name="age"
+                  placeholder="Age"
+                  min="18"
+                  max="65"
+                  required
+                />
+              </label>
+              </fieldset>
+            </div>
+         
+          <div id="container">
+            <select name="education" required style="display: inline">
+              <option value="">Select your education level</option>
+              <option value="high_school">High School</option>
+              <option value="bachelor">Bachelor's Degree</option>
+              <option value="master">Master's Degree</option>
+              <option value="doctorate">Doctorate</option>
+            </select>
+            <select name="language" required style="display: inline">
+              <option value="">Select the lannguage you operate in</option>
+              <option value="python">Python</option>
+              <option value="c++">C++</option>
+              <option value="javascript">JavaScript</option>
+              <option value="java">Java</option>
+              <option value="rust">Rust</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+          <div id="attachment">
+          <h3>Attach your Resume</h3>
+          <p>File accepted: .pdf, .doc/docx - Max file size: 150KB</p>
+         
+            <input type="file" />
+          </div>
+          
+          <div id="button">
+            <button type="submit">Submit</button>
+          </div>
+        </form>
+      </main>
+      <hr id="bottom-line" />
+      <footer>
+        <h2>Contact Us</h2>
+        <address>
+          <ul>
+            <li>Address: 123, Main Street, City, Country</li>
+
+            <li>Phone: <a href="tel:+917818870589">+917818870589</a></li>
+
+            <li>
+              Email:
+              <a href="mailto:amitsaumya.2007@gmail.com"
+                >amitsaumya.2007@gmail.com</a
+              >
+            </li>
+
+            <li>
+              LinkedIn:
+              <a href="https://www.linkedin.com/in/amitsaumya/">LinkedIn</a>
+            </li>
+          </ul>
+        </address>
+      </footer>
+    </div>
+  </body>
+</html>
