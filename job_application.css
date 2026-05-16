@@ -80,6 +80,22 @@ input{
     background-color: rgb(13, 12, 33);
    
 }
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="number"] {
+  background-color: white;
+  color: black;
+  border: 1px solid #ccc;
+}
+
+input:focus {
+  background-color: white;
+  color: black;
+  outline: none;
+  border-color: #6c63ff; /* optional highlight color */
+}
+
 #attachment{
     display: flex;
     flex-direction: column;
